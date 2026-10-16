@@ -1,12 +1,12 @@
 ### October 6, 2026
 
 Attendees:
--[x] Ben
--[x] Bosco
--[x] Jason
--[x] Jonny
--[ ] Eshaan
--[x] lasitha
+- [x] Ben
+- [x] Bosco
+- [x] Jason
+- [x] Jonny
+- [ ] Eshaan
+- [ ] lasitha
 
 - Went over user stories, story boards, assigning risk level and story points
 - Overview of project description
@@ -17,12 +17,12 @@ Attendees:
 
 ### October 15,2026
 
-[x] Ben
-[x] Bosco
-[x] Jason
-[x] Jonny
-[ ] Eshaan
-[x] lasitha
+- [x] Ben
+- [x] Bosco
+- [x] Jason
+- [x] Jonny
+- [ ] Eshaan
+- [x] lasitha
 
 # Todays Notes
 
