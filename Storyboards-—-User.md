@@ -29,7 +29,7 @@ Requirements: US 1.07.03, US 1.08.01, US 1.10.01
 Requirements: US 1.01.01, US 1.01.02, US 1.01.03, US 1.12.01
 
 6. Campsite Page
-<img width="1,147.5" height="700.75" alt="Campsite Page" src="https://github.com/user-attachments/assets/f8775a70-fd09-4a8e-8e40-23ef7f4ae04f" />
+<img width="1147.5" height="700.75" alt="Campsite Page" src="https://github.com/user-attachments/assets/f8775a70-fd09-4a8e-8e40-23ef7f4ae04f" />
 
 Requirements: US 1.01.04, US 1.01.05, US 1.01.06, US 1.02.01, US 1.02.02, US 1.04.01, US 1.04.02, US 1.04.03, US 1.13.01
 
