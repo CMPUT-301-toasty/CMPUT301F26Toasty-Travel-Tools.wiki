@@ -1,4 +1,4 @@
-# User Interface Mockups — Owner
+# Storyboards — Owner
 
 
 This page presents the user interface mockups for the Admin role of our campsite application. The screens illustrate the main owner functions and the controls used to complete them.
