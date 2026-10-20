@@ -1,4 +1,4 @@
-### Storyboards - User
+### UI Flow Mockups - User
 
 This page presents the user interface mockups for the User role of our campsite application. The screens illustrate the main user functions and the controls used to complete them.
 
@@ -35,7 +35,7 @@ Requirements: US 1.01.01, US 1.01.02, US 1.01.03, US 1.12.01
 
 Requirements: US 1.01.04, US 1.01.05, US 1.01.06, US 1.02.01, US 1.02.02, US 1.04.01, US 1.04.02, US 1.04.03, US 1.13.01
 
-### UI Flow Mockups - User
+### Storyboards - User
 1. Log-in
 <img width="1147.5" height="700.75" alt="flow login" src="https://github.com/user-attachments/assets/dff435e4-b96d-44bd-8fc3-a4c6949fdfac" />
 
