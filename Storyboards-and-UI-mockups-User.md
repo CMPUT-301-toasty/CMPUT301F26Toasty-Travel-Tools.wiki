@@ -1,6 +1,5 @@
-### UI Flow Mockups - User
-
-This page presents the user interface mockups for the User role of our campsite application. The screens illustrate the main user functions and the controls used to complete them.
+### UI Mockups - User
+Illustrations of the layout and purpose of UI screens for users.
 
 1. Sign-in and Sign-up
 Users may create an account with a username and password, or by linking their device with an account.
@@ -42,7 +41,7 @@ Users may enter into lotteries and wait lists on campsite pages, view the durati
 Requirements: US 1.01.04, US 1.01.05, US 1.01.06, US 1.02.01, US 1.02.02, US 1.04.01, US 1.04.02, US 1.04.03, US 1.13.01
 
 ### Storyboards - User
-Illustrations of functions the user may carry out.
+The screens illustrate the main user functions and the controls used to complete them.
 
 1. Log-in
 Flow of the user logging into the app and entering the homepage.
