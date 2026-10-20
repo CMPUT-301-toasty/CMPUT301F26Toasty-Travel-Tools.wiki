@@ -6,4 +6,14 @@ This page presents the user interface mockups for the User role of our campsite 
 
 Requirements: US 1.09.01, US 1.11.01
 
-2.
+2. Reservations
+<img width="607.5" height="666" alt="reservations" src="https://github.com/user-attachments/assets/7b878251-95b0-44db-a888-57d9c0a9d950" />
+
+Requirements: US 1.06.01, US 1.06.02, US 1.06.07
+
+
+3. Notifications
+<img width="337.5" height="700.75" alt="notifications" src="https://github.com/user-attachments/assets/17ffad3a-17ef-494b-af13-72d5613fff75" />
+
+
+Requirements: US 1.06.01, US 1.06.02, US 1.06.07
