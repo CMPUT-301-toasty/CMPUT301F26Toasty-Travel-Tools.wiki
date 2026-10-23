@@ -60,7 +60,7 @@ Attendees:
 * generate k doc for each class
 * USE PRS and properly follow PR best practices
 
-- For next meeting
+-For next meeting
 * Set up repo
 * Set up firebase
 * redo stuff based on feedback
