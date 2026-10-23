@@ -35,3 +35,34 @@ Attendees:
 
 # TO-DO by next week
 * finish all user stories TUESDAY 20th
+
+### October 22,2026
+
+- [x] Ben
+- [x] Bosco
+- [x] Jason
+- [x] Jonny
+- [x] Eshaan
+- [x] lasitha
+
+-Feedback on Project part 1
+
+* backlog - estimation was difficult due to recursive nature of features added causing risk levels to change.
+* CRC cards - everything went well, simple classes, no struggle.
+* UI and Story Boards - went well everything on time, storyboard flow went well, keep UI consistent for final project, breakdown UI mockups into smaller parts.
+
+-TO-DO
+* Finish half of the USER STORIES
+* Update storyboards as we go
+* update backlog as we go
+* start off the UML as its created
+* code tests for most cases (10-15 each class)
+* generate k doc for each class
+* USE PRS and properly follow PR best practices
+
+- For next meeting
+* Set up repo
+* Set up firebase
+* redo stuff based on feedback
+* begin the user stories
+* sign up for APIs google
