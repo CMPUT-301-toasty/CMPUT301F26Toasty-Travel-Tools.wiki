@@ -4,7 +4,10 @@
 
 | Responsibility | Collaborators |
 | :--- | :--- |
-| Has details which can be edited by Campsite Owners. Able to be reserved by Entrants who win the Lottery draw in a first-come first-serve basis. Has a QR code which shows details about it.  | Entrant, Campsite Owner, Lottery system, QR code, Schedule, Reservation, Image, Review
+| - Has details which can be edited by Campsite Owners 
+- Entrants who win the Lottery can reserve it
+- They are first-come first-serve
+- Has a QR code which shows details about it  | Entrant, Campsite Owner, Lottery system, QR code, Schedule, Reservation, Image, Review
 
 ---
 
