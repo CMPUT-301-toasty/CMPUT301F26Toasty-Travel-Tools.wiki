@@ -2,9 +2,9 @@
 
 ### Class: Campsite 
 
-| Responsibility<img width="700"> | Collaborators |
+| Responsibility | Collaborators |
 | :--- | :--- |
-| * Has details which can be edited by Campsite Owners<br> * Entrants who win the Lottery can reserve it<br> * They are first-come first-serve<br> * Has a QR code which shows details about it  | Entrant, Campsite Owner, Lottery system, QR code, Schedule, Reservation, Image, Review |
+| Class Responsilbilites:<br> * They are first-come first-serve<br> * Has a QR code which shows details about it<br><br> User Actions:<br> * Details are edited by Campsite Owners<br> * Entrants who win the Lottery can reserve it | Entrant, Campsite Owner, Lottery system, QR code, Schedule, Reservation, Image, Review |
 
 ---
 
@@ -12,7 +12,7 @@
 
 | Responsibility | Collaborators |
 | :--- | :--- |
-| Able to be scanned by a entrant. Shows details about campsite and allows a entrant to join the lottery system | Campsite, Lottery system
+| Class Responsibilities:<br> * Provides a way to access the lottery<br> *  Shows details about campsite<br><br> User Actions:<br> * Scanned by an entrant | Campsite, Lottery system
 
 ---
 
@@ -20,8 +20,7 @@
 
 | Responsibility | Collaborators |
 | :--- | :--- |
-| Owns a campsite. Able to post campsite(s) for a block of time let entrants join the lottery system. Able to message entrants
-who are reserving their campsite. Manages campsite details and also the lottery which the campsite is associated with. Can upload Images. | Entrant, Lottery system, QR Code, Campsite, Image, Chatting System, Reservation, Schedule, Notification
+| Class Responsibilities<br> * Knows which campsites it owns<br> * Knows the campsites associated to the campsite<br><br> User Actions:<br> * Posts campsite(s) for a block of time let entrants join the lottery system<br> * Sends messages to entrants who have reserved their campsite<br> * Manages campsite details and also the lottery which the campsite is associated with<br> * Uploads images for the campsite | Entrant, Lottery system, QR Code, Campsite, Image, Chatting System, Reservation, Schedule, Notification
 
 ---
 
@@ -29,8 +28,7 @@ who are reserving their campsite. Manages campsite details and also the lottery 
 
 | Responsibility | Collaborators |
 | :--- | :--- |
-| Joins lottery draws for campsite reservations. Able to search for campsites, see details about them, make reservations
-if chosen by the lottery, scan QR codes, update personal information, and message campsite owners if they have reserved a campsite. Can upload Image as profile picture. | Campsite, Campsite owner, Lottery System, QR Code, Image, Chatting System, Notifications, Review
+| Class Responsibilities: * Personal Information<br> * Knows the lotteries it joined<br> *  <br> * Joins lottery draws for campsite reservations<br><br> User Actions:<br> * Joins lottery draws for campsite reservations<br> * Searches for campsites<br> * View details about campsites<br> * Make reservations if chosen by the lottery<br> * Scans QR codes<br> * Updates personal information<br> * Message campsite owners if they have reserved a campsite<br> * Uploads profile picture | Campsite, Campsite owner, Lottery System, QR Code, Image, Chatting System, Notifications, Review
 
 ---
 
