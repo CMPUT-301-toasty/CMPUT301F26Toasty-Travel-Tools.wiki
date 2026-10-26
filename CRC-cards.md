@@ -2,7 +2,7 @@
 
 ### Class: Campsite 
 
-| Responsibility<br><img width="700"> | Collaborators |
+| Responsibility<img width="700"> | Collaborators |
 | :--- | :--- |
 | * Has details which can be edited by Campsite Owners<br> * Entrants who win the Lottery can reserve it<br> * They are first-come first-serve<br> * Has a QR code which shows details about it  | Entrant, Campsite Owner, Lottery system, QR code, Schedule, Reservation, Image, Review |
 
