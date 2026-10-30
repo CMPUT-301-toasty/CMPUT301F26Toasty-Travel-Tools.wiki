@@ -66,3 +66,30 @@ Attendees:
 * redo stuff based on feedback
 * begin the user stories
 * sign up for APIs google
+
+### October 29, 2026
+
+Attendees:
+- [] Ben
+- [] Bosco
+- [] Jason
+- [x] Jonny
+- [x] Eshaan
+- [x] lasitha
+
+-Things to do: 
+* Setup repo and firebase
+* Apply for google API
+* Setup AndroidStudio project
+* Finish half of the user stories
+* create UML
+* Write k doc for each class
+* Update story board as needed
+
+-For next week
+* Eshaan - Setup admin stories
+* Jonny - setup repo (firebase, androidstudio project, github CI, initial pages)
+* Lasitha - Recreate story boards, rethink Campsite class structure
+* Get the homepage done and fully setup repo
+
+***
