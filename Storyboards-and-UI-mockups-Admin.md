@@ -80,61 +80,364 @@ Allows the admin to act as a campsite owner and/or entrant using the admin profi
 
 This page illustrates the sequence of actions an admin takes to complete the main administrative tasks. Arrows show transitions between interface states, and each storyboard references the relevant user stories.
 
-## 1. Remove a Registered Campsite
+## 1. Remove a User profile
 
-The admin opens the campsite list, selects a campsite for removal, confirms or cancels the action, and sees the updated list.
+    
+<table>
+<tr>
+<td align="center">
+<img src="https://github.com/user-attachments/assets/fa3f6395-7200-4921-9b57-f71e0e429c84" alt="Admin Dashboard" width="280" />
+<br>
+Admin Dashboard
+</td>
 
-<img width="399" height="639" alt="Storyboard 1 - Remove Campsite" src="https://github.com/user-attachments/assets/199d4a94-cb7a-463a-9517-cc486065538f" />
+<td align="center">
+Admin selects Campsites
+<br><br>
+<strong>→</strong>
+</td>
 
-**Requirements:** US 03.04.01, US 03.01.01
+<td align="center">
+<img src="https://github.com/user-attachments/assets/6cd777cd-0e5c-4bfc-83c4-33a50ad4429d" alt="Registered Campsites" width="280">
+<br>
+Campsite List
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/6cd777cd-0e5c-4bfc-83c4-33a50ad4429d" alt="Registered Campsites" width="280" />
+<br>Campsite List
+</td>
+
+<td align="center" width="30%">
+Admin selects Remove on a campsite
+<br><br>
+<strong>→</strong>
+</td>
+
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/f22e7b0b-820e-4c7b-9a0b-5da8ed417409" alt="Remove Campsite Confirmation" width="280" />
+<br>Remove Campsite Confirmation
+</td>
+</tr>
+</table>
+
+
+
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/f22e7b0b-820e-4c7b-9a0b-5da8ed417409" alt="Remove Campsite Confirmation" width="280" />
+<br>Confirmation Dialog
+</td>
+
+<td align="center" width="30%">
+Admin confirms campsite removal
+<br><br>
+<strong>→</strong>
+</td>
+
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/6cd777cd-0e5c-4bfc-83c4-33a50ad4429d" alt="Updated Campsite List" width="280" />
+<br>Updated Campsite List
+<br><br>
+<em>The removed campsite no longer appears.</em>
+</td>
+</tr>
+</table>
 
 
 ## 2. Remove a User Profile
 
-The admin opens user profiles, selects a profile for removal, confirms or cancels the action, and sees the updated list.
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/fa3f6395-7200-4921-9b57-f71e0e429c84" alt="Admin Dashboard" width="280" />
+<br>Admin Dashboard
+</td>
 
-<img width="399" height="639" alt="Storyboard 1 - Remove Profile" src="https://github.com/user-attachments/assets/6967ba3a-749a-40c3-b8d7-acb2a49bb449" />
+<td align="center" width="30%">
+Admin selects Profiles
+<br><br>
+<strong>→</strong>
+</td>
+
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/3ac6c6ff-c16a-4f36-95f5-7e1e60b33642" alt="User Profiles" width="280" />
+<br>User Profiles
+</td>
+</tr>
+</table>
 
 
-**Requirements:** US 03.05.01, US 03.02.01
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/3ac6c6ff-c16a-4f36-95f5-7e1e60b33642" alt="User Profiles" width="280" />
+<br>User Profiles
+</td>
+
+<td align="center" width="30%">
+Admin selects a profile and taps Remove
+<br><br>
+<strong>→</strong>
+</td>
+
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/ef384e12-a463-4260-8fb6-7da4e23a3660" alt="Confirm Profile Removal" width="280" />
+<br>Profile Removal Confirmation
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/ef384e12-a463-4260-8fb6-7da4e23a3660" alt="Confirm Profile Removal" width="280" />
+<br>Confirmation Dialog
+</td>
+
+<td align="center" width="30%">
+Admin confirms profile removal
+<br><br>
+<strong>→</strong>
+</td>
+
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/3ac6c6ff-c16a-4f36-95f5-7e1e60b33642" alt="Updated User Profiles" width="280" />
+<br>Updated User Profiles
+<br><br>
+<em>The removed profile no longer appears.</em>
+</td>
+</tr>
+</table>
+
 
 ## 3. Remove an Uploaded Image
 
-The admin opens uploaded images, selects an image for removal, confirms or cancels the action, and sees the updated gallery.
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/fa3f6395-7200-4921-9b57-f71e0e429c84" alt="Admin Dashboard" width="280" />
+<br>Admin Dashboard
+</td>
+<td align="center" width="30%">
+Admin selects Uploaded Images
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/33d6de42-2c5c-4b5f-9845-3533806197d1" alt="Uploaded Images" width="280" />
+<br>Uploaded Images
+</td>
+</tr>
+</table>
 
-<img width="399" height="639" alt="Storyboard 3 - Remove Image" src="https://github.com/user-attachments/assets/3a7125a0-4495-42bf-a013-fecb2fea60e1" />
+
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/33d6de42-2c5c-4b5f-9845-3533806197d1" alt="Uploaded Images" width="280" />
+<br>Uploaded Images
+</td>
+<td align="center" width="30%">
+Admin selects an image and taps Remove
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/5222db8f-7b8d-4382-a636-2d181a8e8a32" alt="Confirm Image Removal" width="280" />
+<br>Image Removal Confirmation
+</td>
+</tr>
+</table>
 
 
-**Requirements:** US 03.06.01, US 03.03.01
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/5222db8f-7b8d-4382-a636-2d181a8e8a32" alt="Confirm Image Removal" width="280" />
+<br>Confirmation Dialog
+</td>
+<td align="center" width="30%">
+Admin confirms image removal
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/33d6de42-2c5c-4b5f-9845-3533806197d1" alt="Updated Uploaded Images" width="280" />
+<br>Updated Image Gallery
+<br><em>The removed image no longer appears.</em>
+</td>
+</tr>
+</table>
 
-## 4. Remove an Owner Who Violates App Policy
+## 4. Remove a Campsite Owner Who Violates App Policy
 
-The admin reviews an owner reported for violating app policy, selects removal, confirms or cancels the action, and sees the updated owner list.
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/fa3f6395-7200-4921-9b57-f71e0e429c84" alt="Admin Dashboard" width="280" />
+<br>Admin Dashboard
+</td>
+<td align="center" width="30%">
+Admin selects Owner Moderation
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/dab2df72-2adc-42c2-9613-9f1cdead5b20" alt="Owner Moderation" width="280" />
+<br>Owner Moderation
+</td>
+</tr>
+</table>
 
-<img width="399" height="639" alt="Storyboard 4 - Remove Owner" src="https://github.com/user-attachments/assets/f653caf1-d5d1-4ad7-887c-57c578fab797" />
 
-**Requirement:** US 03.07.01
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/dab2df72-2adc-42c2-9613-9f1cdead5b20" alt="Owner Moderation" width="280" />
+<br>Owner Moderation
+</td>
+<td align="center" width="30%">
+Admin selects a violating owner and taps Remove
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/8899799f-b015-4d04-a99c-9896f462b499" alt="Confirm Owner Removal" width="280" />
+<br>Owner Removal Confirmation
+</td>
+</tr>
+</table>
+
+
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/8899799f-b015-4d04-a99c-9896f462b499" alt="Confirm Owner Removal" width="280" />
+<br>Confirmation Dialog
+</td>
+<td align="center" width="30%">
+Admin confirms owner removal
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/dab2df72-2adc-42c2-9613-9f1cdead5b20" alt="Updated Owner Moderation" width="280" />
+<br>Updated Owner List
+<br><em>The removed owner no longer appears.</em>
+</td>
+</tr>
+</table>
+
 
 ## 5. Review Notification Logs
 
-The admin opens notification logs and reviews the available notification records.
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/fa3f6395-7200-4921-9b57-f71e0e429c84" alt="Admin Dashboard" width="280" />
+<br>Admin Dashboard
+</td>
+<td align="center" width="30%">
+Admin selects Notification Logs
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/267c2c7c-c107-4bcd-bcf4-b993c77a974e" alt="Notification Logs" width="280" />
+<br>Notification Logs
+</td>
+</tr>
+</table>
 
-<img width="399" height="639" alt="Storyboard 5_ Notification Logs" src="https://github.com/user-attachments/assets/f058646c-28c9-4b95-905b-13016b08c50f" />
 
-**Requirement:** US 03.08.01
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/267c2c7c-c107-4bcd-bcf4-b993c77a974e" alt="Notification Logs" width="280" />
+<br>Notification Logs
+</td>
+<td align="center" width="30%">
+Admin selects and reviews notification records
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/267c2c7c-c107-4bcd-bcf4-b993c77a974e" alt="Notification Logs" width="280" />
+<br>Reviewed Notification Records
+</td>
+</tr>
+</table>
 
 ## 6. Review Message Logs
 
-The admin opens message logs and reviews messages between campsite owners and entrants who reserved a campsite.
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/fa3f6395-7200-4921-9b57-f71e0e429c84" alt="Admin Dashboard" width="280" />
+<br>Admin Dashboard
+</td>
+<td align="center" width="30%">
+Admin selects Message Logs
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/010e4369-2237-4145-ad45-9848ecdebc93" alt="Message Logs" width="280" />
+<br>Message Logs
+</td>
+</tr>
+</table>
 
-<img width="399" height="639" alt="Storyboard 6_ Message Logs" src="https://github.com/user-attachments/assets/59bbe9b5-dd9b-47ff-9bd4-7c96781e5d0b" />
 
-**Requirement:** US 03.12.01
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/010e4369-2237-4145-ad45-9848ecdebc93" alt="Message Logs" width="280" />
+<br>Message Logs
+</td>
+<td align="center" width="30%">
+Admin reviews messages between campsite owners and entrants
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/010e4369-2237-4145-ad45-9848ecdebc93" alt="Reviewed Message Logs" width="280" />
+<br>Reviewed Message Logs
+</td>
+</tr>
+</table>
 
 ## 7. Act as a Campsite Owner and/or Entrant
 
-The admin opens the admin profile and chooses to act as a campsite owner, an entrant, or both as supported by the application.
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/fa3f6395-7200-4921-9b57-f71e0e429c84" alt="Admin Dashboard" width="280" />
+<br>Admin Dashboard
+</td>
+<td align="center" width="30%">
+Admin selects Profile
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/817b3d1a-f4ff-46ff-895f-0d5e82dc97fb" alt="Admin Profile" width="280" />
+<br>Admin Profile
+</td>
+</tr>
+</table>
 
-<img width="399" height="639" alt="Storyboard 7_ Switch Role" src="https://github.com/user-attachments/assets/79768ce2-543b-4227-892c-280e6e0d6371" />
 
-**Requirement:** US 03.11.01
+<table>
+<tr>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/817b3d1a-f4ff-46ff-895f-0d5e82dc97fb" alt="Admin Profile" width="280" />
+<br>Admin Profile
+</td>
+<td align="center" width="30%">
+Admin chooses to act as a Campsite Owner or Entrant
+<br><br><strong>→</strong>
+</td>
+<td align="center" width="35%">
+<img src="https://github.com/user-attachments/assets/817b3d1a-f4ff-46ff-895f-0d5e82dc97fb" alt="Admin Profile and Role Switching" width="280" />
+<br>Role Selection
+</td>
+</tr>
+</table>
+
