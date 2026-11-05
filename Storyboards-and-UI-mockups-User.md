@@ -4,4 +4,4 @@ The screens illustrate the main user functions and the controls used to complete
 
 ### UI Mockups - User
 Illustrations of the layout and purpose of UI screens for users.
-<width="100%" alt="image" src="https://github.com/user-attachments/assets/31e81a81-bae9-4d2d-9a04-03ee760481c5" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/31e81a81-bae9-4d2d-9a04-03ee760481c5" />
