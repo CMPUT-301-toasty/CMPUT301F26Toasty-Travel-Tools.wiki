@@ -71,8 +71,8 @@ Attendees:
 
 Attendees:
 - [ ] Ben
-- [ ] Bosco
-- [ ] Jason
+- [ ] Bosco (midterm conflict)
+- [ ] Jason (midterm conflict)
 - [x] Jonny
 - [x] Eshaan
 - [x] lasitha
