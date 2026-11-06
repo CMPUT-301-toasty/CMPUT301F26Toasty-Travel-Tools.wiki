@@ -35,3 +35,12 @@
 | confirmation screen error | On the confirmation screen, the campsite name was not showing | helped debug the error |
 | identify user by deviceId | How to get an android user's deviceId | showed built in functions and code that could get a user's deviceId |
 | How to send notifications | How to send notifications in AndroidStudio | Showed functions and code that sends notifications to a device |
+
+### Jason Xec
+
+| Use | Prompt | Result |
+| --- | --- | --- |
+| Owner campsite | How to store data for user IDs for seemless login | helped write code for owner |
+| Adding image usability | How would I go about storing images as urls for campsites | helped frame the ideas around the image storage |
+| lotteries connecting to campsites not working | Why when my lotteries are created they show up in firebase and not in the app | helped fix error with lotteries Id not connecting with the campsite ID |
+| How to communicate users to owners campsite error  | How to add users to a list of entrants into the lottery that the owners create | found error with capitalization effecting entrants not being comunicated |
