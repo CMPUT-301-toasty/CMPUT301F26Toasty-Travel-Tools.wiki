@@ -70,9 +70,9 @@ Attendees:
 ### October 29, 2026
 
 Attendees:
-- [] Ben
-- [] Bosco
-- [] Jason
+- [ ] Ben
+- [ ] Bosco
+- [ ] Jason
 - [x] Jonny
 - [x] Eshaan
 - [x] lasitha
@@ -87,9 +87,10 @@ Attendees:
 * Update story board as needed
 
 -For next week
-* Eshaan - Setup admin stories
+* Eshaan - Setup admin stories US : 3.xx.xx
 * Jonny - setup repo (firebase, androidstudio project, github CI, initial pages)
 * Lasitha - Recreate story boards, rethink Campsite class structure
+* Ben - setup reservation and lotteries logic
 * Get the homepage done and fully setup repo
 
 ***
@@ -104,11 +105,14 @@ Attendees:
 - [x] lasitha
 
 -Things to do: 
-* Finish User stories
-* finish testing
-* finish UML
+* Finish User stories - Everyone ( finish your assigned user stories from the backlog )
+* finish testing - (write UI/model tests for basic functionality) Jason
+* finish UML - Bosco
+* Write up scrum documentations - Jason
 
 -For next week
 * prep the demo
+* Review and work on feedback for the storyboards
+* Write reviews after the hand in date for project part 3
 ***
 
