@@ -16,3 +16,13 @@
 | error fixing details | can you assist in debugging this function | provided reasons for possible errors |
 | explaining lottery and active campsite logic | can you explain how the lottery and active campsites work | provided in depth explanation |
 | kdocs correct format | is this the correct format for kdocs | told me any issues with my kdocs |
+
+### Eshaan Kalra
+
+| Use | Prompt | Result |
+| --- | --- | --- |
+| admin campsite screen | help me add a remove button and confirmation popup for campsites | showed me how to add the functionality |
+| firebase deletion | help me delete a campsite and its related reservations | helped me write the firebase deletion code |
+| admin images screen | help me display campsite images and add a delete option | helped me connect the screen to firebase storage |
+| fixing errors | why am I getting errors when loading campsite data from firestore | explained the errors and helped me fix the code |
+| profile screen | help me display and save profile information using firebase | helped me work with profile data in firestore |
