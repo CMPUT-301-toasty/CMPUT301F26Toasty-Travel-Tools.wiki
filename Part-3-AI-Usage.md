@@ -26,3 +26,12 @@
 | admin images screen | help me display campsite images and add a delete option | helped me connect the screen to firebase storage |
 | fixing errors | why am I getting errors when loading campsite data from firestore | explained the errors and helped me fix the code |
 | profile screen | help me display and save profile information using firebase | helped me work with profile data in firestore |
+
+### Jonathan Kim
+
+| Use | Prompt | Result |
+| --- | --- | --- |
+| lottery drawing | How to randomly draw some people from a entrants from a lottery stored on firestore | helped write code for lottery |
+| confirmation screen error | On the confirmation screen, the campsite name was not showing | helped debug the error |
+| identify user by deviceId | How to get an android user's deviceId | showed built in functions and code that could get a user's deviceId |
+| How to send notifications | How to send notifications in AndroidStudio | Showed functions and code that sends notifications to a device |
