@@ -93,3 +93,22 @@ Attendees:
 * Get the homepage done and fully setup repo
 
 ***
+### October 29, 2026
+
+Attendees:
+- [x] Ben
+- [x] Bosco
+- [x] Jason
+- [x] Jonny
+- [x] Eshaan
+- [x] lasitha
+
+-Things to do: 
+* Finish User stories
+* finish testing
+* finish UML
+
+-For next week
+* prep the demo
+***
+
