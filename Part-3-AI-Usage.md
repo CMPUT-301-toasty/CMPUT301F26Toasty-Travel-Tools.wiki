@@ -44,3 +44,10 @@
 | Adding image usability | How would I go about storing images as urls for campsites | helped frame the ideas around the image storage |
 | lotteries connecting to campsites not working | Why when my lotteries are created they show up in firebase and not in the app | helped fix error with lotteries Id not connecting with the campsite ID |
 | How to communicate users to owners campsite error  | How to add users to a list of entrants into the lottery that the owners create | found error with capitalization effecting entrants not being comunicated |
+
+### Lasitha Jayasumana
+
+| Use | Prompt | Result |
+| --- | --- | --- |
+| Profile Screen | How to change colour and alpha of a box, and how to edit its alignment | Helped me with modifying the visual properties of screen elements|
+
