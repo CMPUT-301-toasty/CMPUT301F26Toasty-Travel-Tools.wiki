@@ -116,3 +116,27 @@ Attendees:
 * Write reviews after the hand in date for project part 3
 ***
 
+### November 19th, 2026
+
+Attendees:
+- [x] Ben
+- [x] Bosco
+- [x] Jason
+- [x] Jonny
+- [x] Eshaan
+- [x] lasitha
+
+-Things to do: 
+* MAJOR: FIX UI to match the Mockups
+* Set up the google maps API
+* Use google code scanner
+* Check the new User stories and create changes soon
+
+-For next week
+* fix the qr code scanner
+* set up billing for blaze plan
+* finish up some user stories
+* IMMAGES IMMAGES IMMAGES
+* check the new user stories please
+* update the backlog and story boards
+
