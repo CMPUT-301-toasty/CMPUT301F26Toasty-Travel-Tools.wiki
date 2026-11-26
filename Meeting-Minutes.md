@@ -140,3 +140,9 @@ Attendees:
 * check the new user stories please
 * update the backlog and story boards
 
+
+### November 25th, 2026
+
+- For next week
+* Ben - will work on the notifications that managers can send out, once done I will work on UI
+
