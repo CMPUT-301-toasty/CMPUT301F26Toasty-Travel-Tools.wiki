@@ -143,6 +143,26 @@ Attendees:
 
 ### November 25th, 2026
 
+Attendees:
+- [x] Ben
+- [x] Bosco
+- [x] Jason
+- [x] Jonny
+- [x] Eshaan
+- [x] lasitha
+
+-Things to do
+* set up CI/CD
+* finish user stories
+* finish off the UI remake to match the figma
+* make all the admin stuff only in the firebase
+* make sure if you are working on something to assign it to yourself and update the storyboards
+* practice the demo
+* wow factor completion
+* add a ReadMe and update wiki home page 
+
 - For next week
 * Ben - will work on the notifications that managers can send out, once done I will work on UI
+* Jason - fix UI and qr code stuff
+* Boc - Kdocs and 
 
