@@ -21,3 +21,13 @@
 | Told me what the previous code from my peer did | [pasted the function], does this header (Entrants) show the waitlist for the lottery | Yes this header is for the waitlist of the lottery |
 | Help me debug messaging entrants and manager | Why does this code not work properly | Pointed out area that I should look at and provided some solutions | 
 | Helped me with file organization | How should I split up the active, past, and cancelled screens | Use a different screen for each one to ensure that the codebase is clear | 
+
+
+### Jonathan Kim
+| Use | Prompt | Result |
+| --- | --- | --- |
+| Help in deciding how to implement campsite rules and policies | Would it be better to allow campsite owners to type rules and keep them in a list of strings or restrict rules and only allow certain rules and policies to be entered | suggested me to keep them in a list of strings and allow campsite owners to freely enter their own rules |
+| Finalizing CRC cards | Do these CRC cards make sense | Suggested changes to make CRC cards more accurate |
+| Changing method of picking dates | Can you display a calendar where a user can pick dates. Unavailable dates should be greyed out | Provided general code of using a calendar to pick dates instead of typing them out |
+| help with solving a merge conflict | [pasted conflicts] Is there a way to preserve the functionality of both files while merging | Gave suggestions of what to give up and what to keep |
+| Help understanding a user story | [pasted story] For this user story, should it be that each campsite should have one reservation per day or the entire lottery has one reservation per day | Suggested that the user story expects that each campsite should have 1 reservation per day |
