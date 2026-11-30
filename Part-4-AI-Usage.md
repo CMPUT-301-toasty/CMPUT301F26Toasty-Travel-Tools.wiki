@@ -9,3 +9,13 @@
 | messaging system | can you provide a step by step process breaking down how to create messaging system | broke it down into smaller steps in general code |
 | updating firestore fields | how to update and change firestore fields | provided general code and functions for changing data
 | adding new owners to lottery | can you explain the steps to complete this user story based | helped write code
+
+
+### Benjamin He
+| Use | Prompt | Result |
+| --- | --- | --- |
+| Helped me lay out storyboards | Helped me see if these storyboards have the correct flow | pointed out areas that were missing/incorrect |
+| Helped me clarify what the issue wanted to do | Would user cancelations and manager cancelations for reservations fall into the same category in Firebase? | It depends on what the program wants but it is easier to just have them the same |
+| Told me what the previous code from my peer did | [pasted the function], does this header (Entrants) show the waitlist for the lottery | Yes this header is for the waitlist of the lottery |
+| Help me debug messaging entrants and manager | Why does this code not work properly | Pointed out area that I should look at and provided some solutions | 
+| Helped me with file organization | How should I split up the active, past, and cancelled screens | Use a different screen for each one to ensure that the codebase is clear | 
