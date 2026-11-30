@@ -8,6 +8,8 @@ This page presents the user interface mockups for the Admin role of our campsite
 The main entry point to the admin functions.
 
 <img width="412" height="916" alt="Admin dashboard" src="https://github.com/user-attachments/assets/fa3f6395-7200-4921-9b57-f71e0e429c84" />
+<img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/54b482fa-716f-4518-9954-d0685b34b42b" />
+
 
 **Requirements:** Admin navigation to the required features.
 
