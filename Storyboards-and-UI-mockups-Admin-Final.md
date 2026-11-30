@@ -440,6 +440,5 @@ Admin chooses to act as a Campsite Owner or Entrant
 </td>
 </tr>
 </table>
-<img width="328" height="358" alt="image" src="https://github.com/user-attachments/assets/6123c19e-17c0-4805-95ee-e96835ad345a" />
 
 
