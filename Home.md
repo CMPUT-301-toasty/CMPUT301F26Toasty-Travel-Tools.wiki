@@ -1,6 +1,6 @@
 <html><head></head><body><h1>Toasty Travel Tools Wiki</h1>
 <p><strong>Toasty Travel Tools</strong> is an Android app for booking campsites through lotteries. Anyone can browse campsites, join a campsite's lottery and, if they win, claim a spot. Anyone can also list their own campsite and manage it: edit it, run lotteries, see bookings and message guests. Admins get extra moderation tools.</p>
-<p>Think <em>Airbnb for browsing, Instagram for ownership</em>: there are no separate modes. Everyone uses the same app, and owner tools appear on the campsites you listed.</p>
+
 <p>Built for <strong>CMPUT 301 (Fall 2026)</strong> by team <strong>Toasty</strong>.</p>
 <hr>
 <h2>Wiki contents</h2>
