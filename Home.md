@@ -43,7 +43,7 @@ Built for **CMPUT 301 (Fall 2026)** by team **Toasty**.
 ### Storyboards & UI mockups
 | Page | What's in it |
 |---|---|
-| [[Storyboards and UI mockups User ‐ Final Checkpoint]] | Guest/user flows for the final checkpoint |
+| [[Storyboards and UI mockups ‐ Final Checkpoint]] | Guest/user flows for the final checkpoint |
 | [[Storyboards and UI mockups User]] | Guest/user flows |
 | [[Storyboards and UI mockups Owners]] | Campsite owner flows |
 | [[Storyboards and UI mockups Admin]] | Admin moderation flows |
