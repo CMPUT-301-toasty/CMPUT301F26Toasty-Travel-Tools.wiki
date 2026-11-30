@@ -31,3 +31,12 @@
 | Changing method of picking dates | Can you display a calendar where a user can pick dates. Unavailable dates should be greyed out | Provided general code of using a calendar to pick dates instead of typing them out |
 | help with solving a merge conflict | [pasted conflicts] Is there a way to preserve the functionality of both files while merging | Gave suggestions of what to give up and what to keep |
 | Help understanding a user story | [pasted story] For this user story, should it be that each campsite should have one reservation per day or the entire lottery has one reservation per day | Suggested that the user story expects that each campsite should have 1 reservation per day |
+
+### Lasitha Jayasumana
+| Use | Prompt | Result |
+| --- | --- | --- |
+| Help generating a bitmap from an array of bytes | How to create a bitmap from an array of bytes for a QR code? | Referred me to using the bitmap class from android, along with generating the bitmap with an array of ints which represented colour values. |
+| Help display a bitmap on composable | How to display a bitmap on Composable? | Showed me how to use image to display a bitmap, along with changing the filter quality to ensure the code stays readable |
+| Help implement a QR Scanner | Android QR scanner API | Referred me to use the QR Scanner from Google play services, which was the simplest way to implement a scanner. |
+| Help with a bug fix in QR Code generation | Why is this QR Code off by one letter? | Referred based off my comment in the code that I intended to skip polynomial division when the leading byte in the buffer was 0, but forgot to implement it, which in rare cases cause an error in ECC generation |
+| Help with dealing with race conditions in Composable? | How to ensure code is executed in order? | Showed me how to use a launchedEffect to ensure code is executed before further execution within a composable function. |
