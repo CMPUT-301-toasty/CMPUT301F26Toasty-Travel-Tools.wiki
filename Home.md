@@ -120,7 +120,7 @@ Full setup, architecture, Firestore schema and navigation routes are documented 
 |---|
 | [[EshaanKalra](https://github.com/EshaanKalra)](https://github.com/EshaanKalra) |
 | [[boscochann](https://github.com/boscochann)](https://github.com/boscochann) |
-| [[jjk5](https://github.com/jjk5)](https://github.com/jjk5) |
+| [[jonny-rla](https://github.com/jjk5)](https://github.com/jonny-rla) |
 | [[jxec](https://github.com/jxec)](https://github.com/jxec) |
 | [[Benjamin-He123](https://github.com/Benjamin-He123)](https://github.com/Benjamin-He123) |
 | [[llasitha](https://github.com/llasitha)](https://github.com/llasitha) |
