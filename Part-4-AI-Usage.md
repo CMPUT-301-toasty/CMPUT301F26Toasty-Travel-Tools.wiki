@@ -9,6 +9,8 @@
 | messaging system | can you provide a step by step process breaking down how to create messaging system | broke it down into smaller steps in general code |
 | updating firestore fields | how to update and change firestore fields | provided general code and functions for changing data
 | adding new owners to lottery | can you explain the steps to complete this user story based | helped write code
+| waitlist capacity | how to set a waitlist capacity | helped write code |
+| inviting other owners | how to set up multiple owners system with invites | helped write code |
 
 
 ### Benjamin He
