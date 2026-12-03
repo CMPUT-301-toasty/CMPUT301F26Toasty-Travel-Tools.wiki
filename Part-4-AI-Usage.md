@@ -40,3 +40,14 @@
 | Help implement a QR Scanner | Android QR scanner API | Referred me to use the QR Scanner from Google play services, which was the simplest way to implement a scanner. |
 | Help with a bug fix in QR Code generation | Why is this QR Code off by one letter? | Referred based off my comment in the code that I intended to skip polynomial division when the leading byte in the buffer was 0, but forgot to implement it, which in rare cases caused an error in ECC generation. |
 | Help with dealing with race conditions in Composable? | How to ensure code is executed in order? | Showed me how to use a launchedEffect to ensure code is executed before further execution within a composable function. |
+
+### Jason Xec
+ 
+| Use | Prompt | Result |
+| --- | --- | --- |
+| Fixing the NaN rating bug (PR #157) | "Why does a campsite's rating show NaN when it has no reviews?" | Explained that dividing a score total of 0 by a count of 0 produces NaN. Suggested guarding the zero-count case, moving the rating text into a small formatting helper, and running the rating update in a `LaunchedEffect` so it doesn't repeat on every recomposition. |
+| Small UI bug fix for the owner filter (PR #100) | "The owner filter shows a blank list when the owner has no campsites. How should I handle the empty state?" | Suggested checking for an empty filtered list and showing a "no campsites owned" message instead of an empty screen. |
+| Displaying campsite images (PR #132) | "How do I display an image on the campsite details screen in Jetpack Compose?" | Provided general Compose code for loading and showing an image on the details screen. |
+| Uploading campsite photos to Firebase Storage (PR #132) | "How can I let owners upload multiple photos for a campsite and store them in Firebase Storage?" | Outlined storing a list of image URLs on each campsite, using a multi-photo picker, uploading photos on add/edit, deleting removed photos, and cleaning up a campsite's photo folder when it is deleted. |
+| Writing unit and UI tests (PR #102) | "Can you help me write unit tests for my model and validation classes, and UI tests for the owner screens?" | Helped write model/validation unit tests and Compose UI tests, and explained how to structure test cases around expected behaviour. |
+| Unit tests for the rating fix (PR #157) | "What test cases should I write to make sure the rating never shows NaN?" | Suggested edge cases such as zero reviews, a single review and non-whole averages, which became `RatingFormatTests`. |
